@@ -23,6 +23,13 @@ Founder of multiple platforms delivering real-world ROI across construction, pub
 - 🏗️ Shipping real products in **construction tech, govtech, and B2B marketplaces**
 - 📈 Turning complex business problems into **clean, scalable software**
 
+## 🔗 Website & Open Source
+
+- [adryanserage.ca](https://adryanserage.ca/en/): services, case studies and articles, in English and [French](https://adryanserage.ca/)
+- [Aetheris](https://adryserage.github.io/Aetheris/): code review rules and checks for AI coding assistants
+- [Markspot](https://adryserage.github.io/Markspot/): mark a spot on a web page, Claude Code fixes it
+- [Trafficity](https://adryserage.github.io/Trafficity/en/): free software for studying road traffic in Quebec
+
 ## 🤝 Collaboration
 
 - 👯 Open to collaborating on **serious PaaS / SaaS products**
