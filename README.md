@@ -26,7 +26,7 @@ Founder of multiple platforms delivering real-world ROI across construction, pub
 ## 🔗 Website & Open Source
 
 - [adryanserage.ca](https://adryanserage.ca/en/): services, case studies and articles, in English and [French](https://adryanserage.ca/)
-- [Aetheris](https://adryserage.github.io/Aetheris/): code review rules and checks for AI coding assistants
+- [Aetheris](https://adryserage.github.io/aetheris/): code review rules and checks for AI coding assistants
 - [Markspot](https://adryserage.github.io/Markspot/): mark a spot on a web page, Claude Code fixes it
 - [Trafficity](https://adryserage.github.io/Trafficity/en/): free software for studying road traffic in Quebec
 
